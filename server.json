@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "Graylog MCP",
+  "title": "Local MCP Registry (dev)",
+  "description": "Local Graylog MCP registry exposing a Streamable HTTP endpoint on localhost:9000.",
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "transport": "streamable-http",
+      "url": "http://localhost:9000/api/mcp"
+    }
+  ]
+}
